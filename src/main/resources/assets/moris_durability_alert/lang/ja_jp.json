@@ -1,0 +1,11 @@
+{
+  "hud.moris_durability_alert.title": "[!] 装備の耐久値に注意",
+  "hud.moris_durability_alert.remaining": "残り耐久値: %s / %s",
+  "hud.moris_durability_alert.critical": "破損間近: %s / %s",
+  "slot.moris_durability_alert.head": "頭",
+  "slot.moris_durability_alert.chest": "胴",
+  "slot.moris_durability_alert.legs": "脚",
+  "slot.moris_durability_alert.feet": "足",
+  "slot.moris_durability_alert.mainhand": "メインハンド",
+  "slot.moris_durability_alert.offhand": "オフハンド"
+}

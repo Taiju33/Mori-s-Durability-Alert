@@ -1,0 +1,11 @@
+{
+  "hud.moris_durability_alert.title": "[!] Equipment durability low",
+  "hud.moris_durability_alert.remaining": "Remaining: %s / %s",
+  "hud.moris_durability_alert.critical": "Critical: %s / %s",
+  "slot.moris_durability_alert.head": "Head",
+  "slot.moris_durability_alert.chest": "Chest",
+  "slot.moris_durability_alert.legs": "Legs",
+  "slot.moris_durability_alert.feet": "Feet",
+  "slot.moris_durability_alert.mainhand": "Main hand",
+  "slot.moris_durability_alert.offhand": "Offhand"
+}
