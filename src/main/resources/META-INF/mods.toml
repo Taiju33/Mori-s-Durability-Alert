@@ -1,0 +1,28 @@
+modLoader="javafml"
+loaderVersion="[61,62)"
+license="All Rights Reserved"
+clientSideOnly=true
+
+[[mods]]
+modId="moris_durability_alert"
+version="1.0.0"
+displayName="Mori's Durability Alert"
+authors="Mori"
+displayTest="IGNORE_ALL_VERSION"
+description='''Warns before equipped armor and held items break.
+Shows a yellow HUD warning at 10% durability and a red warning at 5%.
+Thresholds and HUD position can be configured on the client.'''
+
+[[dependencies.moris_durability_alert]]
+modId="forge"
+mandatory=true
+versionRange="[61.2.4,62)"
+ordering="NONE"
+side="CLIENT"
+
+[[dependencies.moris_durability_alert]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.21.11]"
+ordering="NONE"
+side="CLIENT"
